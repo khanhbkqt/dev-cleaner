@@ -1,0 +1,36 @@
+{
+  "name": "dev-cleaner",
+  "version": "1.0.0",
+  "description": "🧹 Plugin-based TUI disk cleaner for developers — finds and removes junk (node_modules, build caches, AI models, Docker) across 30+ patterns.",
+  "type": "module",
+  "bin": {
+    "dev-cleaner": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "disk-cleaner", "developer-tools", "cli", "tui", "node-modules",
+    "cache-cleaner", "docker", "npm-cache", "devops", "productivity"
+  ],
+  "author": "khanhbkqt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khanhbkqt/dev-cleaner.git"
+  },
+  "homepage": "https://github.com/khanhbkqt/dev-cleaner#readme",
+  "bugs": {
+    "url": "https://github.com/khanhbkqt/dev-cleaner/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "os": ["darwin", "linux"],
+  "files": [
+    "index.js",
+    "utils.js",
+    "registry.js",
+    "cleaners/"
+  ]
+}
